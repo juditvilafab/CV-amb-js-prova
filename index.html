@@ -1,0 +1,346 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CV interactiu – Judit Vila</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Radios: 1 obert a la vegada (kept for semantics + no-js fallback) -->
+  <input class="tab" type="radio" name="cv" id="tab-about" checked>
+  <input class="tab" type="radio" name="cv" id="tab-formacio">
+  <input class="tab" type="radio" name="cv" id="tab-experiencia">
+  <input class="tab" type="radio" name="cv" id="tab-conocimientos">
+  <input class="tab" type="radio" name="cv" id="tab-reconocimientos">
+  <input class="tab" type="radio" name="cv" id="tab-idiomas">
+  <input class="tab" type="radio" name="cv" id="tab-contacto">
+
+  <main class="main-total">
+    <div class="chrome">
+      <div class="chrome-left">
+        <div class="chip">CV</div>
+        <div class="chip chip-muted">Interactive</div>
+      </div>
+
+      <div class="chrome-right">
+        <div class="hint">Click a columna · ← → per moure · Enter per obrir</div>
+      </div>
+
+      <!-- animated active marker -->
+      <div class="active-marker" aria-hidden="true"></div>
+    </div>
+
+    <div class="layout" id="layout" aria-label="CV sections">
+
+      <!-- =======================
+           ABOUT
+      ======================== -->
+      <section class="panel about" data-index="0" data-tab="tab-about">
+        <!-- CLOSED -->
+        <label class="closed" for="tab-about" aria-label="Obrir secció About" tabindex="0">
+          <div class="col-card">
+            <p class="vertical-text">JUDIT VILA FÀBREGAS</p>
+          </div>
+        </label>
+
+        <!-- OPEN -->
+        <div class="open" role="region" aria-label="About" tabindex="0">
+          <header class="open-header">
+            <h2 class="open-title">JUDIT VILA FÀBREGAS</h2>
+          </header>
+
+          <div class="about-photo">
+            <img src="retrat.jpg" alt="Retrat" />
+          </div>
+
+          <div class="open-body">
+            <p>
+              Soy una estudiante de diseño gráfico con habilidades multidis-
+              ciplinarees. Me apasiona crear proyectos donde la estética y la
+              funcionalidad se encuentran, y mi objetivo es seguir desarro-
+              llando mis capacidades creativas en entornos dinámicos.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- =======================
+           FORMACIÓ
+      ======================== -->
+      <section class="panel formacio" data-index="1" data-tab="tab-formacio">
+        <!-- CLOSED -->
+        <label class="closed" for="tab-formacio" aria-label="Obrir secció Formació" tabindex="0">
+          <div class="col-card">
+            <p class="vertical-text">FORMACIÓN ACADÉMICA</p>
+          </div>
+        </label>
+
+        <!-- OPEN -->
+        <div class="open" role="region" aria-label="Formació" tabindex="0">
+          <header class="open-header">
+            <h2 class="open-title">FORMACIÓN ACADÉMICA</h2>
+          </header>
+
+          <div class="open-body">
+            <ul class="list">
+              <li>
+                Ciclo Superior Gráfica Publicitaria<br>
+                Setiembre 2024 - Fecha prevista finalización Junio 2026<br>
+                Cic-Elisava
+              </li>
+              <li>
+                Ciclo Medio en Asistencia al Produc-<br>
+                to Gráfico Interactivo<br>
+                Setiembre 2022 - Junio 2024<br>
+                Cic-Elisava
+              </li>
+              <li>
+                Study Abroad Summer: Graphic<br>
+                Communication Design Programme<br>
+                Julio 2023<br>
+                University of Arts of London (UAL)
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- =======================
+           EXPERIÈNCIA
+      ======================== -->
+      <section class="panel experiencia" data-index="2" data-tab="tab-experiencia">
+        <!-- CLOSED -->
+        <label class="closed" for="tab-experiencia" aria-label="Obrir secció Experiència" tabindex="0">
+          <div class="col-card">
+            <p class="vertical-text">EXPERIENCIA LABORAL</p>
+          </div>
+        </label>
+
+        <!-- OPEN -->
+        <div class="open" role="region" aria-label="Experiència" tabindex="0">
+          <header class="open-header">
+            <h2 class="open-title">EXPERIENCIA LABORAL</h2>
+          </header>
+
+          <div class="open-body">
+            <div class="exp-text">
+              <p>•Agencia publicitaria. FA-RO Marketing GmbH</p>
+              <p>https://www.fa-ro.de/</p>
+              <p>Beca Erasmus+</p>
+              <p>Alemania (Múnich)</p>
+              <p>Práctica en inglés</p>
+              <p>Marzo 2024 – Junio 2024</p>
+              <p>Diseño carteles</p>
+              <p>Diseño web</p>
+              <p>Diseño de una portada de libro</p>
+              <p>Investigación de imágenes para varios proyectos</p>
+
+              <br />
+
+              <p>•Servicios medioambientales. Consorcio de Residuos del Maresme</p>
+              <p>https://maresmecircular.cat/</p>
+              <p>Premio Metropolis FP Lab</p>
+              <p>España (Mataró)</p>
+              <p>Septiembre 2025 – Noviembre 2025</p>
+              <p>Creación de una campaña publicitaria</p>
+              <p>Producción audiovisual</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =======================
+           CONOCIMIENTOS (CROQUIS VERD)
+      ======================== -->
+      <section class="panel conocimientos" data-index="3" data-tab="tab-conocimientos">
+        <!-- CLOSED -->
+        <label class="closed" for="tab-conocimientos" aria-label="Obrir secció Conocimientos" tabindex="0">
+          <div class="col-card">
+            <p class="vertical-text">CONOCIMIENTOS Y COMPETENCIAS</p>
+          </div>
+        </label>
+
+        <!-- OPEN (estructura exacta del croquis) -->
+        <div class="open open-croquis open-green" role="region" aria-label="Conocimientos" tabindex="0">
+          <div class="croquis-stack">
+
+            <div class="know-title">
+              <h2>EXPERIENCIA LABORAL Y HABILIDADES</h2>
+            </div>
+
+            <header class="know-header">
+              <p>HEADER: CONOCIMIENTOS2</p>
+            </header>
+
+            <div class="know-llistat">
+              <div class="know-text">
+                <p><strong>Conocimientos:</strong></p>
+                <p>•Photoshop</p>
+                <p>•Illustrator</p>
+                <p>•Indisign</p>
+                <p>•Canva</p>
+                <p>•Figma</p>
+                <p>•Premier Pro</p>
+                <p>•Audition</p>
+                <p>•After effects</p>
+                <p>•Illustrator</p>
+                <p>•Photoshop</p>
+                <p>•Instagram</p>
+                <p>•Tiktok</p>
+                <p>•Youtube</p>
+                <p>•Facebook</p>
+
+                <br />
+
+                <p><strong>Habilidades:</strong></p>
+                <p>•Comunicación</p>
+                <p>•Creatividad</p>
+                <p>•Trabajo en equipo</p>
+                <p>•Adaptabilidad</p>
+                <p>•Proactividad</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- =======================
+           RECONOCIMIENTOS (CROQUIS TARONJA)
+      ======================== -->
+      <section class="panel reconocimientos" data-index="4" data-tab="tab-reconocimientos">
+        <!-- CLOSED -->
+        <label class="closed" for="tab-reconocimientos" aria-label="Obrir secció Reconocimientos" tabindex="0">
+          <div class="col-card">
+            <p class="vertical-text">RECONOCIMIENTOS</p>
+          </div>
+        </label>
+
+        <!-- OPEN (estructura exacta del croquis) -->
+        <div class="open open-croquis open-orange" role="region" aria-label="Reconocimientos" tabindex="0">
+          <div class="croquis-stack">
+
+            <header class="reco-header">
+              <h2>RECONOCIMIENTOS</h2>
+            </header>
+
+            <div class="reco-txt">
+              <div class="reco-text">
+                <p>Premio beca Metròpolis FP Lab</p>
+                <p>Junio 2025</p>
+                <p>
+                  Agencia Metropolitana de Barcelona, el Ayuntamiento de Barcelona,
+                  la Diputación de Barcelona y la Fundación BCN Formación Profesional.
+                </p>
+              </div>
+            </div>
+
+            <div class="reco-photo">
+              <img src="entregadepremis.jpg" alt="Entrega de premis" />
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- =======================
+           IDIOMAS (CROQUIS LILA)
+      ======================== -->
+      <section class="panel idiomas" data-index="5" data-tab="tab-idiomas">
+        <!-- CLOSED -->
+        <label class="closed" for="tab-idiomas" aria-label="Obrir secció Idiomas" tabindex="0">
+          <div class="col-card">
+            <p class="vertical-text">IDIOMAS</p>
+          </div>
+        </label>
+
+        <!-- OPEN (estructura exacta del croquis) -->
+        <div class="open open-croquis open-purple" role="region" aria-label="Idiomas" tabindex="0">
+          <div class="croquis-stack">
+
+            <header class="idi-header">
+              <h2>IDIOMAS</h2>
+            </header>
+
+            <div class="idi-llistat">
+              <div class="idi-text">
+                <p>Catalán Nativo</p>
+                <p>Castellano Nativo</p>
+                <p>Inglés C1</p>
+                <p>Francés B1</p>
+
+                <br />
+
+                <p>Inglés</p>
+                <p>Extracurricular activity</p>
+                <p>Setiembre 2010 - Diciembre 2022</p>
+                <p>CIC Escola Idiomes</p>
+              </div>
+            </div>
+
+            <div class="idi-footer"></div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- =======================
+           CONTACTO (CROQUIS VERMELL)
+      ======================== -->
+      <section class="panel contacto" data-index="6" data-tab="tab-contacto">
+        <!-- CLOSED -->
+        <label class="closed" for="tab-contacto" aria-label="Obrir secció Contacto" tabindex="0">
+          <div class="col-card">
+            <p class="vertical-text">CONTACTO</p>
+          </div>
+        </label>
+
+        <!-- OPEN (estructura exacta del croquis) -->
+        <div class="open open-croquis open-red" role="region" aria-label="Contacto" tabindex="0">
+          <div class="croquis-stack">
+
+            <header class="con-header">
+              <h2>CONTACTO</h2>
+            </header>
+
+            <div class="con-txt3">
+              <p>Gracias!</p>
+            </div>
+
+            <div class="con-llistat5">
+              <div class="con-list">
+                <p><strong>Gmail:</strong><br>juditvilafab@gmail.com</p>
+
+                <br />
+
+                <p><strong>Linkedin:</strong><br>@juditvilafab</p>
+
+                <br />
+
+                <p><strong>Behance:</strong><br>@juditvilafab</p>
+
+                <br />
+
+                <p><strong>Instagram:</strong><br>@vilafab_design</p>
+              </div>
+            </div>
+
+            <div class="con-txt4">
+              <p>No dudéis en contactarme</p>
+            </div>
+
+            <div class="con-footer"></div>
+
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
